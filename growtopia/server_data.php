@@ -2,9 +2,9 @@
 header('Content-Type: text/plain; charset=utf-8');
 header('Cache-Control: no-cache, no-store, must-revalidate');
 
-$server_ip   = "134.209.100.230";
+$server_ip   = "168.144.136.5";
 $server_port = "55000";
-$login_url   = "nuvurl.vercel.app";
+$login_url   = "larch.my.id";
 
 echo "server|{$server_ip}\n";
 echo "port|{$server_port}\n";
