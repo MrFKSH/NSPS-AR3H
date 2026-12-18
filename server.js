@@ -3,7 +3,7 @@
 import http from 'http';
 
 const PORT = process.env.PORT || 80;
-const SERVER_IP = process.env.SERVER_IP || '168.144.136.5';
+const SERVER_IP = process.env.SERVER_IP || '157.230.39.210';
 const SERVER_PORT = process.env.SERVER_PORT || '55000';
 const LOGIN_URL = process.env.LOGIN_URL || 'larch.my.id';
 
