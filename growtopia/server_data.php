@@ -2,7 +2,7 @@
 header('Content-Type: text/plain; charset=utf-8');
 header('Cache-Control: no-cache, no-store, must-revalidate');
 
-$server_ip   = "168.144.136.5";
+$server_ip   = "157.230.39.210";
 $server_port = "55000";
 $login_url   = "larch.my.id";
 
